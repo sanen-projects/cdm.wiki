@@ -19,13 +19,13 @@ To the User.class, for example
 
     bootstrap.query(user).insert();
 
- **Insert user and specify fields**
+### Insert user and specify fields
 
 	bootstrap.query(user).setFields("name").insert();
 
 
 
-**Insert user and specify except fields**
+### Insert user and specify except fields
 
 	bootstrap.query(user).setExceptFields("name").insert();
 
@@ -44,7 +44,9 @@ To the User.class, for example
 
 ## Select
 
-**Conditions for**
+Complex conditional queries can be created by combining functions
+
+### Conditions for
 
 	User user = bootstrap.query(User.class).addCondition("id", Cs.EQUALS,1).unique();
 
@@ -66,7 +68,7 @@ To the User.class, for example
 			}));
 		}).limit(0,10).list();
 
-**The primary key to find**
+### The primary key to find
 
 	bootstrap.query(User.class,1).find();
 
