@@ -1,8 +1,8 @@
 CDM recommends using mapping between entity classes and database tables to manipulate databases.It also defaults to at least one primary key field per table
 
-# interface
 
-## BasicBean
+
+# BasicBean
 
 The entity classes supported by the CDM must be implementation classes of **BasicBean**.
 Implement this interface with a unique method primarykey() that returns the primarykey field name of the corresponding table.
@@ -26,7 +26,7 @@ For example, in the following example, User returns **"id"** if the primary key 
 		
 		String name;
 		
-		//A number of fields ...
+		//A number of fields,Getter and Setter ...
 	
 		public String primarykey() {
 			return "id";
@@ -34,7 +34,7 @@ For example, in the following example, User returns **"id"** if the primary key 
 	
 	}
 
-## Behavior
+# Behavior
 
 In addition to the BasicBean interface, the Behavior interface is also provided to support [DDD](https://www.jdon.com/ddd.html "DDD模式") mode
 
