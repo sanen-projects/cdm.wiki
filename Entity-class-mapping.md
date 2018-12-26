@@ -55,3 +55,4 @@ The entity class that implements the Behavior interface can operate like this
 	user.createTable();
 	user.setName("Tom");
 	user.insert();
+
