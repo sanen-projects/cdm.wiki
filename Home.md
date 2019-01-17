@@ -1,5 +1,5 @@
 
-# cdm-api
+# Cdm
 Java™ ORM Framework
 
 ## Have the following characteristics
