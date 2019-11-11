@@ -5,7 +5,7 @@
   * [定义实体类](http://www.baidu.com)
   * [注解的使用](http://www.baidu.com)
 * [Map操作](http://www.baidu.com)
-* [DDD Model](http://www.baidu.com)
+* [DDD 模式](http://www.baidu.com)
 
 ## stream接口
 
