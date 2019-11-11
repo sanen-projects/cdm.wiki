@@ -20,7 +20,7 @@
 
 ## Springboot整合cdm
 
-## Information
+## 常见问题
 
 * [Change Log](http://www.baidu.com)
 
