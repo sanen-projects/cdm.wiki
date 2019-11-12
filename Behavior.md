@@ -1,4 +1,4 @@
-> Behavior顾名思义是为实体类添加行为的接口。（实现是基于Bootstrap的二次封装，所以使用时确保此时已存在Bootstrap实例）
+> Behavior顾名思义是为实体类添加行为的接口，弱化了Bootstrap的存在，更像是实体类自身的操作。（实现是基于Bootstrap的二次封装，所以使用时确保此时已存在Bootstrap实例）
 
 ## 应用场景
 * 简化Rest中的增删改查
