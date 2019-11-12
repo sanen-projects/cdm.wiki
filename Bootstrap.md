@@ -29,5 +29,5 @@ System.out.println(bootstrap.dataInformation().getTableNames());
 
 ## 生命周期
 
-用Bootstraps创建的实例会在系统运行时一直存在，直到Bootstraps.remove(bootstrapId);
-同时任何时候想拿到Bootstrap实例只需要通过创建时指定的id获取：Bootstraps.get(bootstrapId);
+* 用Bootstraps创建的实例会在系统运行时一直存在，直到Bootstraps.remove(bootstrapId);
+* 同时任何时候想拿到Bootstrap实例只需要通过创建时指定的id获取：Bootstraps.get(bootstrapId);
