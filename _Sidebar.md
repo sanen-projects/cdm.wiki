@@ -13,8 +13,8 @@
   * [注解的使用](http://www.baidu.com)
 * [Map操作](http://www.baidu.com)
 * [DDD 模式](http://www.baidu.com)
-* [DDD stream接口](http://www.baidu.com)
-* [DDD 使用事务](http://www.baidu.com)
+* [stream接口](http://www.baidu.com)
+* [使用事务](http://www.baidu.com)
 * [与Springboot整合](http://www.baidu.com)
 
 ## 常见问题
