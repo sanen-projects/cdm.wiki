@@ -1,4 +1,4 @@
-Behavior顾名思义是为实体类添加行为的接口，内部为Bootstrap的二次封装来为实体类添加增删改查的行为。
+> Behavior顾名思义是为实体类添加行为的接口，内部为Bootstrap的二次封装来为实体类添加增删改查的行为。
 
 如：
 ``` 
@@ -65,3 +65,15 @@ user.update();
 ```
 user.update("name");
 ```
+
+## 多数据源中使用
+需要为实体类添加注解@BootstrapId来指定操作用由哪个实例完成。
+如：
+```
+  @Table(name = "user")
+  @BootstrapId("system")
+  public class User implements Behavior<User>{
+    ...
+   }
+```
+
