@@ -1,1 +1,57 @@
-todo
+Behavior顾名思义是为实体类添加行为的接口，内部为Bootstrap的二次封装来为实体类添加增删改查的行为。
+
+如：
+``` 
+@Table(name = "user")
+public class User implements Behavior<User>{
+	
+	@Id
+	Integer id;
+        String name;
+	Integer age;
+        
+        public User (){
+        
+        }
+
+        public User (int id){
+          this.id = id;
+        }
+
+	
+}
+
+```
+User类实现Behavior接口自动拥有了增删改查的行为。
+
+### 插入
+
+User user = new User();
+user.setName("张三");
+user.insert();
+
+### 删除
+User user = new User();
+user.setId(1);
+user.delete();
+
+### 查询
+
+主键查找
+User user = new User();
+user.setId(1);
+user = user.findByPk().get();
+
+指定字段查找
+User user = new User();
+user.setName("张三");
+user = user.findByFields("name").get();
+
+### 修改
+
+主键修改
+user.setName("李四");
+user.update();
+
+修改指定字段
+user.update("name");
