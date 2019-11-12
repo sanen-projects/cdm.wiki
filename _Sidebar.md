@@ -1,5 +1,5 @@
 ## 项目引入
-* [Bootstrap实例](https://github.com/sanen-projects/cdm/wiki/Bootstrap实例)
+* [Bootstrap实例]()
   * [Bootstrap的生命周期](http://www.baidu.com)
   * [常用配置](http://www.baidu.com)
   * [多数据源连接](http://www.baidu.com)
