@@ -1,4 +1,4 @@
-## 开始使用
+## 项目引入
 * [Bootstrap实例](http://www.baidu.com)
   * [Bootstrap的生命周期](http://www.baidu.com)
   * [常用配置](http://www.baidu.com)
