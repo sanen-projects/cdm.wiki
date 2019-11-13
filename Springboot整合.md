@@ -6,7 +6,7 @@ cdm:
     enabled: false
 ```
 
-自定义bootstrap实例：
+自定义bootstrap实例，springboot在启动时即会自动创建Bean
 ```
 cdm:
     //开启
