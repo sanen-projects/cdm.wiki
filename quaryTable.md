@@ -36,12 +36,12 @@
 	List<Map<String,Object>> list = bootstrap.queryTable(User.class).addCondition(conds->{
 	
 			//添加复合条件
-			conds.add(C.buid(composite->{
-				composite.add(C.buid("id", Cs.GT, 10),Associated.OR);
+			conds.add(C.composite(composite->{
+				composite.add(C.buid("id", Cs.GT, 10,Associated.OR));
 				composite.add(C.buid("age", Cs.LT,18, Associated.OR));
 				//...  
 				//这里不管添加多少条件都将合并为一个复合条件代入查询
-			}),Associated.OR);
+			},Associated.OR));
 			
 			conds.add(C.eq("sex", 1));
 			
