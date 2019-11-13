@@ -12,6 +12,11 @@ bootstrap.queryMap("tableName", map).setPrimary("id").create();
 bootstrap.queryMap("tableName", map).insert();
 ```
 
+批量插入(批量修改同理)
+```        
+bootstrap.queryMap("tableName", maps).insert();
+```
+
 主键删除
 ```
 bootstrap.queryMap("tableName", map).setPrimary("id").delete();
