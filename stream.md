@@ -4,8 +4,8 @@
 
 ```
 bootstrap.queryTable("user").stream(1000, rows->{
-			System.out.println(rows);
-		});
+	System.out.println(rows);
+});
 ```
 * int buffersize 缓存数据量
 * Consumer<List<Map<String, Object>>> rows 提供一个消费者来消费数据
