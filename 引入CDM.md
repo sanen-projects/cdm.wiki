@@ -7,7 +7,7 @@
 <dependency>
     <groupId>online.sanen</groupId>
     <artifactId>cdm-all</artifactId>
-    <version>2.2.0</version>
+    <version>最新版本</version>
 </dependency>
 
 ```
